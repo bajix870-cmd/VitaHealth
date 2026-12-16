@@ -86,7 +86,10 @@ class _AuthScreenState extends State<AuthScreen> {
               return Row(
                 children: [
                   Expanded(flex: 45, child: _buildWelcomePanel()),
-                  Expanded(flex: 55, child: _buildFormPanel()),
+                  Expanded(
+                    flex: 55,
+                    child: SingleChildScrollView(child: _buildFormPanel()),
+                  ),
                 ],
               );
             }
