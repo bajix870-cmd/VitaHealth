@@ -18,9 +18,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Setup Flutter
@@ -33,7 +34,7 @@ jobs:
         run: flutter pub get
 
       - name: Build Flutter Web
-        run: flutter build web --release --base-href "/VitaHealth/"
+        run: flutter build web --release --base-href "/VitaHealth/" --no-tree-shake-icons
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -46,6 +47,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
