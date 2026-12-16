@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-
-import '../../doctor_dashboard/screens/doctor_dashboard_screen.dart';
-import '../../admin_dashboard/screens/admin_dashboard_screen.dart';
+import 'package:vita_health/features/doctor_dashboard/screens/doctor_dashboard_screen.dart';
+import 'package:vita_health/features/admin_dashboard/screens/admin_dashboard_screen.dart';
 
 class StaffLoginScreen extends StatefulWidget {
   const StaffLoginScreen({super.key});

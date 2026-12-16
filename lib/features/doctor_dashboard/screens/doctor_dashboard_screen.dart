@@ -388,7 +388,7 @@ class _DoctorDashboardScreenState extends State<DoctorDashboardScreen> {
   // Section title
   Widget _sectionTitle(String title, {Widget? trailing}) {
     return Row(
-      children: [
+      children: <Widget>[
         Expanded(
           child: Text(
             title,
@@ -399,7 +399,7 @@ class _DoctorDashboardScreenState extends State<DoctorDashboardScreen> {
             ),
           ),
         ),
-        if (trailing != null) trailing,
+        ?trailing,
       ],
     );
   }
